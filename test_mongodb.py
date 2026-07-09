@@ -1,7 +1,7 @@
 
 from pymongo.mongo_client import MongoClient
 
-uri = "mongodb+srv://krishaitechnologies:<@password>@cluster0.wnqb6.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0"
+uri = "mongodb+srv://jarandesheryas0991_db_user:Shreyas@0307@cluster0.gcsxh6t.mongodb.net/"
 
 # Create a new client and connect to the server
 client = MongoClient(uri)
@@ -12,3 +12,4 @@ try:
     print("Pinged your deployment. You successfully connected to MongoDB!")
 except Exception as e:
     print(e)
+
